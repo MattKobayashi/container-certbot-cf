@@ -15,7 +15,7 @@ services:
       acmenet:
         ipv4_address: 10.30.50.5
   challtestsrv:
-    image: ghcr.io/letsencrypt/pebble-challtestsrv:latest@sha256:26789c714fc40ab2de771fb34c06d13232b8ca4f96f77995483d5dfe8744f276
+    image: ghcr.io/letsencrypt/pebble-challtestsrv:latest@sha256:0152c8cb506e2ecba2900ed47d23932e27e3e6575a7d2c8ef93c7719ee3dea4c
     command: -defaultIPv6 "" -defaultIPv4 10.30.50.3
     ports:
       - 8055:8055 # HTTP Management API
